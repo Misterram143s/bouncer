@@ -4,8 +4,6 @@ A repo guard that catches a leaked secret before it ships. It runs on a
 [Fly.io Sprite](https://fly.io/docs/sprites/) and reaches GitHub through a
 **Sprites connector**, so no GitHub token exists anywhere on the machine.
 
-![Bouncer catching a planted Stripe key](demo.gif)
-
 ## What it does
 
 Point it at a repository, press one button:
